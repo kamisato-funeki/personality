@@ -1,0 +1,5 @@
+interface:
+  display_name: "Personality Forge"
+  short_description: "Build auditable persona, topic, team, and advisory-board Skills."
+  icon: "sparkles"
+  brand_color: "#7C3AED"
